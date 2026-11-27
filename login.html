@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6b1d2f" />
+  <title>Cuenta de Usuario | Raíz Nativa</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-bar">
+      <a href="index.html" class="logo">✦ Raíz Nativa</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="index.html">Explorar</a>
+      <a href="productos.html">Catálogo</a>
+      <a href="contacto.html">Pedidos</a>
+      <a href="chat.html">Chat</a>
+      <a href="subastas.html">Subastas</a>
+      <a href="login.html" class="active">Cuenta</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="alerta-auth" class="form-wrapper"></div>
+
+    <section class="auth-grid">
+      <div class="form-wrapper">
+        <h2>Iniciar Sesión</h2>
+        <form id="form-login" class="styled-form" data-validate="true" novalidate>
+          <label>Correo electrónico
+            <input type="email" id="login-correo" name="correo" required />
+          </label>
+          <label>Contraseña
+            <input type="password" id="login-password" name="password" required />
+          </label>
+          <button type="submit" class="btn-primary">Entrar</button>
+        </form>
+      </div>
+
+      <div class="form-wrapper">
+        <h2>Crear Cuenta</h2>
+        <form id="form-registro" class="styled-form" data-validate="true" novalidate>
+          <label>Nombre completo
+            <input type="text" id="registro-nombre" name="nombre" required />
+          </label>
+          <label>Correo electrónico
+            <input type="email" id="registro-correo" name="correo" required />
+          </label>
+          <label>Contraseña
+            <input type="password" id="registro-password" name="password" required />
+          </label>
+          <button type="submit" class="btn-secondary">Registrarme</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>✦ Raíz Nativa — Artesanías ecológicas mexicanas · Grupo 5A Programación</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

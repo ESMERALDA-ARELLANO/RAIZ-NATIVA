@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6b1d2f" />
+  <title>Raíz Nativa | Tablero Artesanal</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-bar">
+      <a href="index.html" class="logo">✦ Raíz Nativa</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="index.html" class="active">Explorar</a>
+      <a href="productos.html">Catálogo</a>
+      <a href="contacto.html">Pedidos</a>
+      <a href="chat.html">Chat</a>
+      <a href="subastas.html">Subastas</a>
+      <a href="login.html">Cuenta</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <span class="badge-barroco">Estilo Barroco &amp; Naturaleza Mexicana</span>
+      <h1>Artesanías ecológicas con historia</h1>
+      <p>Explora el tablero visual estilo Pinterest, guarda tus piezas favoritas y haz pedidos personalizados.</p>
+    </section>
+
+    <section aria-label="Tablero tipo Pinterest" class="pinterest-grid">
+      <article class="pin-card pin-alto">
+        <div class="pin-media">
+          <img src="img/palma.jpg" alt="Cestería de Palma Tejida" loading="lazy" />
+          <button type="button" class="save-btn" data-id="1">Guardar</button>
+        </div>
+        <div class="pin-body">
+          <span class="pin-tag">Fibras Naturales</span>
+          <h2>Cestería de Palma Tejida</h2>
+          <p class="pin-origin"><strong>Origen:</strong> Sierra y Bajío, México</p>
+          <p class="pin-story">Tejida a mano con palma recolectada de forma sustentable.</p>
+          <div class="pin-footer">
+            <span class="pin-price">$320.00 MXN</span>
+            <a href="productos.html" class="pin-link">Ver más →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pin-card pin-medio">
+        <div class="pin-media">
+          <img src="img/barro.jpg" alt="Vasija de Barro Bruñido" loading="lazy" />
+          <button type="button" class="save-btn" data-id="2">Guardar</button>
+        </div>
+        <div class="pin-body">
+          <span class="pin-tag">Cerámica</span>
+          <h2>Vasija de Barro Bruñido</h2>
+          <p class="pin-origin"><strong>Origen:</strong> Taller Artesanal Mexicano</p>
+          <p class="pin-story">Pulida con piedra natural antes de hornear, sin esmaltes tóxicos.</p>
+          <div class="pin-footer">
+            <span class="pin-price">$450.00 MXN</span>
+            <a href="productos.html" class="pin-link">Ver más →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pin-card pin-corto">
+        <div class="pin-media">
+          <img src="img/jicara.jpg" alt="Jícara Grabada a Mano" loading="lazy" />
+          <button type="button" class="save-btn" data-id="3">Guardar</button>
+        </div>
+        <div class="pin-body">
+          <span class="pin-tag">Madera y Guaje</span>
+          <h2>Jícara Grabada a Mano</h2>
+          <p class="pin-origin"><strong>Origen:</strong> Comunidades Artesanales</p>
+          <p class="pin-story">Tallada con motivos botánicos inspirados en la flora local.</p>
+          <div class="pin-footer">
+            <span class="pin-price">$210.00 MXN</span>
+            <a href="productos.html" class="pin-link">Ver más →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pin-card pin-alto">
+        <div class="pin-media">
+          <img src="img/rebozo.jpg" alt="Rebozo de Algodón Teñido" loading="lazy" />
+          <button type="button" class="save-btn" data-id="4">Guardar</button>
+        </div>
+        <div class="pin-body">
+          <span class="pin-tag">Textiles</span>
+          <h2>Rebozo de Algodón Teñido</h2>
+          <p class="pin-origin"><strong>Origen:</strong> Telares de Cintura</p>
+          <p class="pin-story">Elaborado en telar tradicional con tintes naturales vegetales.</p>
+          <div class="pin-footer">
+            <span class="pin-price">$680.00 MXN</span>
+            <a href="productos.html" class="pin-link">Ver más →</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>✦ Raíz Nativa — Artesanías ecológicas mexicanas · Grupo 5A Programación</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

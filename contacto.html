@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6b1d2f" />
+  <title>Pedidos Personalizados | Raíz Nativa</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-bar">
+      <a href="index.html" class="logo">✦ Raíz Nativa</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="index.html">Explorar</a>
+      <a href="productos.html">Catálogo</a>
+      <a href="contacto.html" class="active">Pedidos</a>
+      <a href="chat.html">Chat</a>
+      <a href="subastas.html">Subastas</a>
+      <a href="login.html">Cuenta</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="form-wrapper">
+      <h1>Pedido Personalizado</h1>
+      <p>Solicita una artesanía a medida indicando materiales, colores o dimensiones.</p>
+
+      <form id="form-pedido" class="styled-form" data-validate="true" novalidate>
+        <label>Nombre completo
+          <input type="text" id="pedido-nombre" name="nombre" required placeholder="Ej. Danna Esmeralda" />
+        </label>
+        <label>Correo electrónico
+          <input type="email" id="pedido-correo" name="correo" required placeholder="correo@ejemplo.com" />
+        </label>
+        <label>Teléfono
+          <input type="tel" id="pedido-telefono" name="telefono" required placeholder="4771234567" />
+        </label>
+        <label>Dirección
+          <input type="text" id="pedido-direccion" name="direccion" required placeholder="Calle, número, colonia y ciudad" />
+        </label>
+        <label>Descripción del pedido
+          <textarea id="pedido-descripcion" name="descripcion" rows="4" required placeholder="Describe la pieza, colores o medidas..."></textarea>
+        </label>
+        <button type="submit" class="btn-primary">Enviar pedido</button>
+      </form>
+
+      <div id="alerta-pedido"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>✦ Raíz Nativa — Artesanías ecológicas mexicanas · Grupo 5A Programación</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

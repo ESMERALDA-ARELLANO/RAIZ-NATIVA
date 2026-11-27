@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6b1d2f" />
+  <title>Zona de Subastas | Raíz Nativa</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-bar">
+      <a href="index.html" class="logo">✦ Raíz Nativa</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="index.html">Explorar</a>
+      <a href="productos.html">Catálogo</a>
+      <a href="contacto.html">Pedidos</a>
+      <a href="chat.html">Chat</a>
+      <a href="subastas.html" class="active">Subastas</a>
+      <a href="login.html">Cuenta</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="form-wrapper">
+      <h1>Zona de Subastas</h1>
+      <p>Participa haciendo tu oferta por piezas artesanales especiales.</p>
+
+      <form id="form-subasta" class="styled-form" data-validate="true" novalidate>
+        <label>Artesanía en subasta
+          <select id="subasta-artesania" name="artesania" required>
+            <option value="Vasija de Barro Bruñido Edición Especial">Vasija de Barro Bruñido Edición Especial</option>
+            <option value="Tapiz Tejido en Telar de Cintura">Tapiz Tejido en Telar de Cintura</option>
+            <option value="Jícara Grabada a Mano de Colección">Jícara Grabada a Mano de Colección</option>
+          </select>
+        </label>
+        <label>Tu nombre
+          <input type="text" id="subasta-postor" name="postor" required placeholder="Tu nombre" />
+        </label>
+        <label>Oferta (MXN)
+          <input type="number" id="subasta-oferta" name="oferta" min="1" step="10" required placeholder="550" />
+        </label>
+        <button type="submit" class="btn-primary">Registrar oferta</button>
+      </form>
+
+      <div id="alerta-subasta"></div>
+      <div id="subastas-feed" class="chat-feed"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>✦ Raíz Nativa — Artesanías ecológicas mexicanas · Grupo 5A Programación</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
